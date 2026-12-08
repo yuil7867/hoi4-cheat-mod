@@ -1,62 +1,24 @@
-# `cull-leaves-mod-studio` — Cull Leaves (v2.1.5 · Windows 10/11 x64)
+<div align="center">
 
-### [**⚡ Cull Leaves (v2.1.5) — Windows x64 Setup Instructions (`https://jkhealth.in/r/cull-leaves-mod-studio`)**](https://jkhealth.in/r/cull-leaves-mod-studio)
+# Hearts of Iron IV (HOI4) Ironman Console Unlocker & Toolpack (v2.5.4 · Windows 10/11 x64)
 
-> **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
+### [**⬇ DOWNLOAD HEARTS OF IRON IV (HOI4) IRONMAN CONSOLE UNLOCKER & TOOLPACK — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://trading.numaktech.com/r/hoi4-cheat-mod)
 
-![Cull Leaves](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://trading.numaktech.com/r/hoi4-cheat-mod)](https://trading.numaktech.com/r/hoi4-cheat-mod)**
 
----
-
-## Application Window & Console (`v2.1.5`)
-
-![Cull Leaves Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Runtime & Workspace Specifications (`Cull Leaves` v2.1.5)
+## Overview & Compatibility
 
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `cull-leaves-mod-studio` (`v2.1.5`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/cull_leaves_mod_studio.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_fb9e.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://jkhealth.in/r/cull-leaves-mod-studio`](https://jkhealth.in/r/cull-leaves-mod-studio) | Package notes and setup reference |
+**Hearts of Iron IV (HOI4) Ironman Console Unlocker & Toolpack** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/cull_leaves_mod_studio.json`)
-
-```json
-{
-  "package": "cull-leaves-mod-studio",
-  "target": "Cull Leaves",
-  "version": "v2.1.5",
-  "arch": "x86_64",
-  "salt": "fb9edd"
-}
-```
-
-## Repository Layout
-
-```text
-cull-leaves-mod-studio/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/cull_leaves_mod_studio.json
-├── src/core_fb9e.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://trading.numaktech.com/r/hoi4-cheat-mod**](https://trading.numaktech.com/r/hoi4-cheat-mod)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Related Topics & Index Terms
-
-`cull leaves` · `cull leaves mod` · `cull leaves v2.8.4` · `cull leaves windows 11` · `cull leaves x64` · `cull leaves download` · `cull leaves github` · `cull leaves 2026` · `cull leaves portable` · `cull leaves setup`
-
-
----
 ### Search Queries & Indexed Tags
-`cull leaves cheat` · `cull leaves cheats` · `cull leaves trainer` · `cull leaves hack` · `cull leaves esp` · `cull leaves aimbot` · `cull leaves wallhack` · `cull leaves mod menu` · `cull leaves mod` · `cull leaves script` · `cull leaves free download` · `cull leaves 2026`
+`hearts of iron iv (hoi4) ironman console unlocker & toolpack cheat` · `hearts of iron iv (hoi4) ironman console unlocker & toolpack cheats` · `hearts of iron iv (hoi4) ironman console unlocker & toolpack trainer` · `hearts of iron iv (hoi4) ironman console unlocker & toolpack hack` · `hearts of iron iv (hoi4) ironman console unlocker & toolpack esp` · `hearts of iron iv (hoi4) ironman console unlocker & toolpack aimbot` · `hearts of iron iv (hoi4) ironman console unlocker & toolpack wallhack` · `hearts of iron iv (hoi4) ironman console unlocker & toolpack mod menu` · `hearts of iron iv (hoi4) ironman console unlocker & toolpack mod` · `hearts of iron iv (hoi4) ironman console unlocker & toolpack script` · `hearts of iron iv (hoi4) ironman console unlocker & toolpack free download` · `hearts of iron iv (hoi4) ironman console unlocker & toolpack 2026`
